@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.spectronomy.cuelib.mixin",
+  "compatibilityLevel": "JAVA_17",${refmap}
+  "mixins": ["CommandsMixin", "MinecraftServerMixin", "PassengersPacketAccess", "PlayerAccess", "PlayerInfoPacketAccess", "PlayerListMixin",
+    "PlayerReachMixin", "ServerPlayerGameModeMixin", "ServerPlayerMixin", "WorldDimensionsMixin"],
+  "client": ["BiomeMixin", "CameraMixin", "EntityAccess", "EntityRenderDispatcherMixin", "GameRendererMixin", "GuiMixin", "ItemInHandRendererMixin",
+    "KeyboardInputMixin", "LevelMixin", "LevelRendererMixin", "LivingEntityRendererMixin", "MinecraftMixin", "MouseHandlerMixin",
+    "MusicManagerMixin", "PlayerMixin", "PlayerModelMixin", "PlayerRendererMixin", "ToastComponentMixin"${version_client_mixins}],
+  "injectors": { "defaultRequire": 1 }
+}

@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "${mod_id}",
+  "version": "${mod_version}",
+  "name": "${mod_name}",
+  "description": "${mod_description}",
+  "authors": ["${mod_author}"],
+  "license": "${mod_license}",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.spectronomy.cuelib.CueLib"],
+    "client": ["dev.spectronomy.cuelib.client.CueLibClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.15",
+    "minecraft": "${mc_range}",
+    "fabric-api": "*"
+  },
+  "custom": { "modmenu": { "badges": ["library"] } }
+}

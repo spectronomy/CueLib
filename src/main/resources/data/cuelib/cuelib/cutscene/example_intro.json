@@ -1,0 +1,19 @@
+{
+  "scene": "cuelib:example_campfire",
+  "look": {"self": true, "chat": false, "bars": true},
+  "time": "sunset",
+  "end": "stay",
+  "steps": [
+    {"music": "minecraft:music.overworld.cherry_grove", "volume": 0.6},
+    {"camera": "wide"},
+    {"subtitle": {"text": "the fire was still warm when they came back", "italic": true}, "ticks": 80, "wait": 30},
+    {"path": ["wide", "side", "main"], "ticks": 160, "look_at": "place:1", "shake": 0.4, "wait": 60},
+    {"sound": "minecraft:block.note_block.chime", "pitch": 0.8},
+    {"act": "wave", "place": "2"},
+    {"subtitle": "someone waved from across the fire", "ticks": 70, "wait": 110},
+    {"act": "none", "place": "2"},
+    {"music": null},
+    {"look": "scene"},
+    {"camera": "main", "transition": "blend", "ticks": 40}
+  ]
+}
