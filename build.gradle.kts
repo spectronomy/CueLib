@@ -288,6 +288,15 @@ dependencies {
 
 java { withSourcesJar() } // so mods that depend on us can read the code in their ide
 
+listOf("jar", "sourcesJar").forEach { taskName ->
+    tasks.named<Jar>(taskName) {
+        from(rootProject.file("LICENSE")) {
+            into("META-INF")
+            rename { "LICENSE_cuelib" }
+        }
+    }
+}
+
 // gradlew release: every node's finished jar in release/ (remapped or reobfuscated where the game runs on other names)
 tasks.register<Copy>("release") {
     from(modstitch.finalJarTask)
